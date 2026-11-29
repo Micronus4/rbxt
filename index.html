@@ -1,28 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#05070c">
-<title>Longevity Archive</title>
-<link id="app-icon" rel="icon" type="image/png" sizes="128x128" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAE5klEQVR4nO2dzU3sMBSFL0+IBhDdzHIkFvRAF1RBF/TAAokl3aBpgA1vZRRCEl9f/51rn09iN5M4Pp+vPc4MESGEzMtVi5PcPT59tzjPaHy+PFfPp8oJGHgdaghR9IAMvg0lRShyIAbfhxIiZB2AwWOQI4L5janhf729Wk81JTf3D0mvt0pgepMmfAZeFo0QFgmS3sDg+1NaBPULY+Ez+LbERNBK8E/zIoaPR6zPtWu065qNIHUJ/Z+6YFwSrQB7JjF8HPay0FSBQwEYvh+sEuwKwPD9YZFAtQgk47IpAEe/X1KrgLoCMHw/pGT1RwDe4BmXrWxVFYCj3x/azH4JwNE/PuuMoxWAo98vmuz4MXByKMDk/AjA+X8ellkfVgDO//6JZcgpYHKyvg/gjdv3D/VrL+dTxZbgMKwAKWFr3z+iFEMJkBt6yvFHkWEIAWoHf3RO7yK4FqBH8Htt8CqCSwEQgl/jVQR3HwMRw1+C3r41ripAbuemjM6cc92+f7ipBC4EsIaRE8L6valt8DIlwE8BlvAv51PxjrceE31KgK4AiDt3y/No24c8JcBWgBbh375//PxZaLWmqAmkANrOyin163PkSKBtA6IEcAKkhF/6HDkBeZUATgANqPMparuOgBJAMzrQO1nTPqQqACPACOEHPEkAIcBI4Qe8SAAhQAxv4Qc8tLu7ALFR4KETj4i1v3cV6C4A6UtXAUYf/QHkKgBbAUYJP4B6Pd0E6D33odGrP2ArAGkDpACo5TIXxOvqIgDL/zY9+gWuAiCOkpKgXR+cAKQtFGByKMDkNBfgaKGDNj/W4ug6Wy8EWQEmhwJMDgWYHAowORRgxWy7lBRgg5xfC3ljSgG8/oijBlMKIEIJAtMKIKL/Xd/IEkwtQEArwYgiNBcAaRt0ScspAWk7nBVgwYzrAgqwYrZ1AQXYYZZ1AZwASB1aY0pAuj6RTgJ4uu/fcl3Qo1/gKoAI3igp9W/n0K5LBFQAVDxVLi3dBPDamXvtzr2eXv0BWwEQy2VgHZbnj41dBUD+2XSMsC4oEX7PaghbAUgbugvguQpoQB79IgACaPAqgYd2QwjgeRG1h5d/fQchgMhYEngJXwRIAJExJPAUvgiYAFpQJUBt1xFwAnj9UkaLf3NfAzgBRNIk6C1CShvQwhcBFUDEx+NYEJ9plAr0Q6Mu51PSg5mW76uF9SlmqMBWgID1UW2lq4L1mMjhi4BXgEDoROvDG9fHsbw3FfTgAy4ECKRMCVu0Wit4CV/EwRSwBr1z0du3xlUFCFinhJp4Cz7gUoAAgghegw+4FiDQQwTvwQeGECBgebCz9fijMJQAS7bCGmHnrjTDCrDFLKGmcPgx8Ob+oVU7SCViGf4I8PnyfFW9NQSCZdbuNoJIWSjA5EQF4DrAL5rsfgnAdcD4rDNWTQGsAv7QZvZHAFaBcdnKVr0IZBXwQ0pWmwLsVQFKgM9eRnuZ8mPg5OwKwCrgj9TRLxKpAJTAD5bwRRRTACXAxxq+SObt4HDir7fXnMMQIyUGoWoRGDOJ1aA9sT7X7uckbfrcPT59x17DalAXzWBL2cwz7fpRhPaUDj5g3vbVSLCEQqSROq1at/Cz9v1TJSB1yLl/U+TGD0XoQ4kbd0Xv/FGENpS8Y1vl1i9FqEONW/VN7v1TCBv8bgYhpC7/AYAKMi7lrdMAAAAAAElFTkSuQmCC">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAE5klEQVR4nO2dzU3sMBSFL0+IBhDdzHIkFvRAF1RBF/TAAokl3aBpgA1vZRRCEl9f/51rn09iN5M4Pp+vPc4MESGEzMtVi5PcPT59tzjPaHy+PFfPp8oJGHgdaghR9IAMvg0lRShyIAbfhxIiZB2AwWOQI4L5janhf729Wk81JTf3D0mvt0pgepMmfAZeFo0QFgmS3sDg+1NaBPULY+Ez+LbERNBK8E/zIoaPR6zPtWu065qNIHUJ/Z+6YFwSrQB7JjF8HPay0FSBQwEYvh+sEuwKwPD9YZFAtQgk47IpAEe/X1KrgLoCMHw/pGT1RwDe4BmXrWxVFYCj3x/azH4JwNE/PuuMoxWAo98vmuz4MXByKMDk/AjA+X8ellkfVgDO//6JZcgpYHKyvg/gjdv3D/VrL+dTxZbgMKwAKWFr3z+iFEMJkBt6yvFHkWEIAWoHf3RO7yK4FqBH8Htt8CqCSwEQgl/jVQR3HwMRw1+C3r41ripAbuemjM6cc92+f7ipBC4EsIaRE8L6valt8DIlwE8BlvAv51PxjrceE31KgK4AiDt3y/No24c8JcBWgBbh375//PxZaLWmqAmkANrOyin163PkSKBtA6IEcAKkhF/6HDkBeZUATgANqPMparuOgBJAMzrQO1nTPqQqACPACOEHPEkAIcBI4Qe8SAAhQAxv4Qc8tLu7ALFR4KETj4i1v3cV6C4A6UtXAUYf/QHkKgBbAUYJP4B6Pd0E6D33odGrP2ArAGkDpACo5TIXxOvqIgDL/zY9+gWuAiCOkpKgXR+cAKQtFGByKMDkNBfgaKGDNj/W4ug6Wy8EWQEmhwJMDgWYHAowORRgxWy7lBRgg5xfC3ljSgG8/oijBlMKIEIJAtMKIKL/Xd/IEkwtQEArwYgiNBcAaRt0ScspAWk7nBVgwYzrAgqwYrZ1AQXYYZZ1AZwASB1aY0pAuj6RTgJ4uu/fcl3Qo1/gKoAI3igp9W/n0K5LBFQAVDxVLi3dBPDamXvtzr2eXv0BWwEQy2VgHZbnj41dBUD+2XSMsC4oEX7PaghbAUgbugvguQpoQB79IgACaPAqgYd2QwjgeRG1h5d/fQchgMhYEngJXwRIAJExJPAUvgiYAFpQJUBt1xFwAnj9UkaLf3NfAzgBRNIk6C1CShvQwhcBFUDEx+NYEJ9plAr0Q6Mu51PSg5mW76uF9SlmqMBWgID1UW2lq4L1mMjhi4BXgEDoROvDG9fHsbw3FfTgAy4ECKRMCVu0Wit4CV/EwRSwBr1z0du3xlUFCFinhJp4Cz7gUoAAgghegw+4FiDQQwTvwQeGECBgebCz9fijMJQAS7bCGmHnrjTDCrDFLKGmcPgx8Ob+oVU7SCViGf4I8PnyfFW9NQSCZdbuNoJIWSjA5EQF4DrAL5rsfgnAdcD4rDNWTQGsAv7QZvZHAFaBcdnKVr0IZBXwQ0pWmwLsVQFKgM9eRnuZ8mPg5OwKwCrgj9TRLxKpAJTAD5bwRRRTACXAxxq+SObt4HDir7fXnMMQIyUGoWoRGDOJ1aA9sT7X7uckbfrcPT59x17DalAXzWBL2cwz7fpRhPaUDj5g3vbVSLCEQqSROq1at/Cz9v1TJSB1yLl/U+TGD0XoQ4kbd0Xv/FGENpS8Y1vl1i9FqEONW/VN7v1TCBv8bgYhpC7/AYAKMi7lrdMAAAAAAElFTkSuQmCC">
-<link id="pwa-manifest" rel="manifest">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#05070c">
+    <title>Longevity Archive</title>
+    <link id="app-icon" rel="icon" type="image/png" sizes="128x128" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAE5klEQVR4nO2dzU3sMBSFL0+IBhDdzHIkFvRAF1RBF/TAAokl3aBpgA1vZRRCEl9f/51rn09iN5M4Pp+vPc4MESGEzMtVi5PcPT59tzjPaHy+PFfPp8oJGHgdaghR9IAMvg0lRShyIAbfhxIiZB2AwWOQI4L5janhf729Wk81JTf3D0mvt0pgepMmfAZeFo0QFgmS3sDg+1NaBPULY+Ez+LbERNBK8E/zIoaPR6zPtWu065qNIHUJ/Z+6YFwSrQB7JjF8HPay0FSBQwEYvh+sEuwKwPD9YZFAtQgk47IpAEe/X1KrgLoCMHw/pGT1RwDe4BmXrWxVFYCj3x/azH4JwNE/PuuMoxWAo98vmuz4MXByKMDk/AjA+X8ellkfVgDO//6JZcgpYHKyvg/gjdv3D/VrL+dTxZbgMKwAKWFr3z+iFEMJkBt6yvFHkWEIAWoHf3RO7yK4FqBH8Htt8CqCSwEQgl/jVQR3HwMRw1+C3r41ripAbuemjM6cc92+f7ipBC4EsIaRE8L6valt8DIlwE8BlvAv51PxjrceE31KgK4AiDt3y/No24c8JcBWgBbh375//PxZaLWmqAmkANrOyin163PkSKBtA6IEcAKkhF/6HDkBeZUATgANqPMparuOgBJAMzrQO1nTPqQqACPACOEHPEkAIcBI4Qe8SAAhQAxv4Qc8tLu7ALFR4KETj4i1v3cV6C4A6UtXAUYf/QHkKgBbAUYJP4B6Pd0E6D33odGrP2ArAGkDpACo5TIXxOvqIgDL/zY9+gWuAiCOkpKgXR+cAKQtFGByKMDkNBfgaKGDNj/W4ug6Wy8EWQEmhwJMDgWYHAowORRgxWy7lBRgg5xfC3ljSgG8/oijBlMKIEIJAtMKIKL/Xd/IEkwtQEArwYgiNBcAaRt0ScspAWk7nBVgwYzrAgqwYrZ1AQXYYZZ1AZwASB1aY0pAuj6RTgJ4uu/fcl3Qo1/gKoAI3igp9W/n0K5LBFQAVDxVLi3dBPDamXvtzr2eXv0BWwEQy2VgHZbnj41dBUD+2XSMsC4oEX7PaghbAUgbugvguQpoQB79IgACaPAqgYd2QwjgeRG1h5d/fQchgMhYEngJXwRIAJExJPAUvgiYAFpQJUBt1xFwAnj9UkaLf3NfAzgBRNIk6C1CShvQwhcBFUDEx+NYEJ9plAr0Q6Mu51PSg5mW76uF9SlmqMBWgID1UW2lq4L1mMjhi4BXgEDoROvDG9fHsbw3FfTgAy4ECKRMCVu0Wit4CV/EwRSwBr1z0du3xlUFCFinhJp4Cz7gUoAAgghegw+4FiDQQwTvwQeGECBgebCz9fijMJQAS7bCGmHnrjTDCrDFLKGmcPgx8Ob+oVU7SCViGf4I8PnyfFW9NQSCZdbuNoJIWSjA5EQF4DrAL5rsfgnAdcD4rDNWTQGsAv7QZvZHAFaBcdnKVr0IZBXwQ0pWmwLsVQFKgM9eRnuZ8mPg5OwKwCrgj9TRLxKpAJTAD5bwRRRTACXAxxq+SObt4HDir7fXnMMQIyUGoWoRGDOJ1aA9sT7X7uckbfrcPT59x17DalAXzWBL2cwz7fpRhPaUDj5g3vbVSLCEQqSROq1at/Cz9v1TJSB1yLl/U+TGD0XoQ4kbd0Xv/FGENpS8Y1vl1i9FqEONW/VN7v1TCBv8bgYhpC7/AYAKMi7lrdMAAAAAAElFTkSuQmCC">
+    <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAE5klEQVR4nO2dzU3sMBSFL0+IBhDdzHIkFvRAF1RBF/TAAokl3aBpgA1vZRRCEl9f/51rn09iN5M4Pp+vPc4MESGEzMtVi5PcPT59tzjPaHy+PFfPp8oJGHgdaghR9IAMvg0lRShyIAbfhxIiZB2AwWOQI4L5janhf729Wk81JTf3D0mvt0pgepMmfAZeFo0QFgmS3sDg+1NaBPULY+Ez+LbERNBK8E/zIoaPR6zPtWu065qNIHUJ/Z+6YFwSrQB7JjF8HPay0FSBQwEYvh+sEuwKwPD9YZFAtQgk47IpAEe/X1KrgLoCMHw/pGT1RwDe4BmXrWxVFYCj3x/azH4JwNE/PuuMoxWAo98vmuz4MXByKMDk/AjA+X8ellkfVgDO//6JZcgpYHKyvg/gjdv3D/VrL+dTxZbgMKwAKWFr3z+iFEMJkBt6yvFHkWEIAWoHf3RO7yK4FqBH8Htt8CqCSwEQgl/jVQR3HwMRw1+C3r41ripAbuemjM6cc92+f7ipBC4EsIaRE8L6valt8DIlwE8BlvAv51PxjrceE31KgK4AiDt3y/No24c8JcBWgBbh375//PxZaLWmqAmkANrOyin163PkSKBtA6IEcAKkhF/6HDkBeZUATgANqPMparuOgBJAMzrQO1nTPqQqACPACOEHPEkAIcBI4Qe8SAAhQAxv4Qc8tLu7ALFR4KETj4i1v3cV6C4A6UtXAUYf/QHkKgBbAUYJP4B6Pd0E6D33odGrP2ArAGkDpACo5TIXxOvqIgDL/zY9+gWuAiCOkpKgXR+cAKQtFGByKMDkNBfgaKGDNj/W4ug6Wy8EWQEmhwJMDgWYHAowORRgxWy7lBRgg5xfC3ljSgG8/oijBlMKIEIJAtMKIKL/Xd/IEkwtQEArwYgiNBcAaRt0ScspAWk7nBVgwYzrAgqwYrZ1AQXYYZZ1AZwASB1aY0pAuj6RTgJ4uu/fcl3Qo1/gKoAI3igp9W/n0K5LBFQAVDxVLi3dBPDamXvtzr2eXv0BWwEQy2VgHZbnj41dBUD+2XSMsC4oEX7PaghbAUgbugvguQpoQB79IgACaPAqgYd2QwjgeRG1h5d/fQchgMhYEngJXwRIAJExJPAUvgiYAFpQJUBt1xFwAnj9UkaLf3NfAzgBRNIk6C1CShvQwhcBFUDEx+NYEJ9plAr0Q6Mu51PSg5mW76uF9SlmqMBWgID1UW2lq4L1mMjhi4BXgEDoROvDG9fHsbw3FfTgAy4ECKRMCVu0Wit4CV/EwRSwBr1z0du3xlUFCFinhJp4Cz7gUoAAgghegw+4FiDQQwTvwQeGECBgebCz9fijMJQAS7bCGmHnrjTDCrDFLKGmcPgx8Ob+oVU7SCViGf4I8PnyfFW9NQSCZdbuNoJIWSjA5EQF4DrAL5rsfgnAdcD4rDNWTQGsAv7QZvZHAFaBcdnKVr0IZBXwQ0pWmwLsVQFKgM9eRnuZ8mPg5OwKwCrgj9TRLxKpAJTAD5bwRRRTACXAxxq+SObt4HDir7fXnMMQIyUGoWoRGDOJ1aA9sT7X7uckbfrcPT59x17DalAXzWBL2cwz7fpRhPaUDj5g3vbVSLCEQqSROq1at/Cz9v1TJSB1yLl/U+TGD0XoQ4kbd0Xv/FGENpS8Y1vl1i9FqEONW/VN7v1TCBv8bgYhpC7/AYAKMi7lrdMAAAAAAElFTkSuQmCC">
+    <link id="pwa-manifest" rel="manifest">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
         html {
             scrollbar-gutter: stable;
         }
+        .hardware-accelerated {
+            transform: translateZ(0);
+            will-change: transform, opacity;
+            backface-visibility: hidden;
+        }
         .dropdown-menu {
             opacity: 0;
-            transform: scaleY(0);
+            transform: scaleY(0) translateZ(0);
             transform-origin: top;
             pointer-events: none;
             transition: opacity 150ms cubic-bezier(0.4, 0, 0.2, 1), transform 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            will-change: transform, opacity;
         }
         .dropdown-menu.open {
             opacity: 1;
-            transform: scaleY(1);
+            transform: scaleY(1) translateZ(0);
             pointer-events: auto;
         }
         .editable-cell:focus {
@@ -37,10 +43,10 @@
 <body class="bg-[#05070c] text-slate-300 min-h-screen antialiased selection:bg-cyan-600 selection:text-slate-200 font-mono">
     <div class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8 text-slate-300 relative">
         
-        <!-- Header (Locked horizontally) -->
+        <!-- Header -->
         <div class="sticky left-4 sm:left-6 lg:left-8 w-[calc(100vw-2rem)] sm:w-[calc(100vw-3rem)] lg:w-full max-w-full flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
             <div class="flex items-center space-x-4">
-                <div class="w-12 h-12 rounded-xl bg-slate-900 border border-cyan-800/60 flex items-center justify-center text-cyan-400 shadow-md shrink-0">
+                <div class="w-12 h-12 rounded-xl bg-slate-900 border border-cyan-800/60 flex items-center justify-center text-cyan-400 shadow-md shrink-0 hardware-accelerated">
                     <svg class="w-7 h-7 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                     </svg>
@@ -79,12 +85,11 @@
                 </div>
             </div>
         </div>
-        <!-- Add Entry Form (Locked horizontally, scrolls vertically) -->
+
+        <!-- Add Entry Form -->
         <div class="sticky left-4 sm:left-6 lg:left-8 w-[calc(100vw-2rem)] sm:w-[calc(100vw-3rem)] lg:w-full max-w-full bg-slate-900/90 p-4 sm:p-6 rounded-lg shadow-xl border border-slate-800 mb-6">
             <h2 class="text-lg font-bold text-slate-200 mb-5 tracking-wide font-mono border-b border-slate-800 pb-2">Add Entry</h2>
-            
             <div class="space-y-5">
-                <!-- Row 1: Name & Gender -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
                     <div class="lg:col-span-4">
                         <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1 tracking-wider">First Name / Title <span class="text-red-400">*</span></label>
@@ -106,15 +111,12 @@
                         </div>
                     </div>
                 </div>
-                <!-- Row 2: Birth, Death, Status/Limbo, Submit -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-start pt-1">
-                    <!-- Birth Date -->
                     <div class="lg:col-span-3 space-y-1">
                         <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">Birth Date <span class="text-red-400">*</span></label>
                         <input type="text" id="form-birth-date" placeholder="Click to Type" class="w-full h-10 bg-slate-950/60 border border-slate-800 rounded p-2.5 text-slate-200 text-xs focus:outline-none focus:border-cyan-600 font-mono">
                         <p id="birth-preview" class="text-[11px] text-red-400 font-mono italic h-4"></p>
                     </div>
-                    <!-- Death Date / Unverified -->
                     <div class="lg:col-span-3 space-y-1">
                         <div class="flex justify-between items-center">
                             <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">Death Date</label>
@@ -123,27 +125,24 @@
                         <input type="text" id="form-death-date" placeholder="Click to Type" class="w-full h-10 bg-slate-950/60 border border-slate-800 rounded p-2.5 text-slate-200 text-xs focus:outline-none focus:border-cyan-600 font-mono">
                         <p id="death-preview" class="text-[11px] text-slate-500 font-mono italic h-4">Alive</p>
                     </div>
-                    <!-- Last Verified (If Limbo) -->
                     <div class="lg:col-span-3 space-y-1">
                         <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">If "Limbo", Last Verified</label>
                         <input type="text" id="form-last-verified" placeholder="Click to Type" class="w-full h-10 bg-slate-950/60 border border-slate-800 rounded p-2.5 text-slate-200 text-xs focus:outline-none focus:border-cyan-600 font-mono">
                         <p class="text-[10px] text-slate-500 font-mono h-4">For Limbo</p>
                     </div>
-                    <!-- Submit Button -->
                     <div class="lg:col-span-3 pt-5">
                         <button type="button" id="submit-btn" disabled class="w-full bg-slate-800 text-slate-600 font-semibold py-2 px-4 rounded transition-colors duration-75 shadow-none cursor-not-allowed text-xs h-10 font-mono tracking-wider uppercase">Add to Database</button>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- Controls: Find in List & Sort Data (Sticky Top & Horizontally Locked) -->
+
+        <!-- Controls -->
         <div id="controls-wrapper" class="sticky top-0 left-4 sm:left-6 lg:left-8 w-[calc(100vw-2rem)] sm:w-[calc(100vw-3rem)] lg:w-full max-w-full z-30 bg-[#05070c]/95 backdrop-blur-sm p-3 sm:p-4 rounded-b-lg border border-slate-800 mb-4 hidden flex-col md:flex-row justify-between items-stretch md:items-center gap-3 shadow-xl">
-            <!-- Find in List -->
             <div class="relative flex-1 max-w-md">
                 <input type="text" id="search-input" placeholder="Find in List (search name, year, status)..." class="w-full h-9 bg-slate-950/80 border border-slate-800 rounded pl-3 pr-8 text-xs text-slate-200 focus:outline-none focus:border-cyan-600 font-mono">
                 <button type="button" id="clear-search-btn" class="hidden absolute right-2.5 top-2 text-slate-500 hover:text-slate-300 text-xs">✕</button>
             </div>
-            <!-- Status Filter & Sort Data -->
             <div class="flex flex-wrap items-center gap-2">
                 <div class="flex items-center bg-slate-950/80 border border-slate-800 rounded p-0.5 text-[11px]">
                     <button type="button" data-filter="ALL" class="filter-btn px-2.5 py-1 rounded bg-cyan-900/60 text-cyan-200 font-bold">All</button>
@@ -158,6 +157,7 @@
                 </select>
             </div>
         </div>
+
         <!-- Data Table -->
         <div id="table-wrapper" class="bg-slate-900 rounded-lg shadow-xl border border-slate-800 hidden">
             <table class="min-w-full divide-y divide-slate-800 text-left text-xs sm:text-sm font-mono">
@@ -210,7 +210,6 @@
             if (!rawText) return null;
             let str = rawText.trim();
             if (!str) return null;
-            // Handle ISO YYYY-MM-DD format (returned by Google Sheets CSV export)
             const isoMatch = str.match(/^(\d{1,4})-(\d{1,2})-(\d{1,2})$/);
             if (isoMatch) {
                 const y = parseInt(isoMatch[1], 10);
@@ -223,7 +222,6 @@
                 if (dt.getMonth() !== m) return null;
                 return { date: dt, isMonthOnly: false };
             }
-            // Handle M/D/YYYY format
             const slashMatch = str.match(/^(\d{1,2})\/(\d{1,2})\/(\d{1,4})$/);
             if (slashMatch) {
                 const m = parseInt(slashMatch[1], 10) - 1;
@@ -236,7 +234,6 @@
                 if (dt.getMonth() !== m) return null;
                 return { date: dt, isMonthOnly: false };
             }
-            // Handle "Month YYYY" format
             const monthYearMatch = str.toLowerCase().replace(/,/g, '').match(/^([a-z]+)\s+(\d{1,4})$/);
             if (monthYearMatch && monthMap.hasOwnProperty(monthYearMatch[1])) {
                 const m = monthMap[monthYearMatch[1]];
@@ -246,7 +243,6 @@
                 dt.setHours(0, 0, 0, 0);
                 return { date: dt, isMonthOnly: true };
             }
-            // Handle "Month D, YYYY" or "D Month YYYY"
             let cleaned = str.toLowerCase().replace(/(\b\d+)(st|nd|rd|th)\b/g, '$1').replace(/\bof\b/g, ' ').replace(/,/g, ' ').trim();
             const parts = cleaned.split(/\s+/);
             if (parts.length === 3) {
@@ -272,13 +268,8 @@
         function formatSheetDate(dateObj, isMonthOnly, rawFallback) {
             if (!dateObj) return rawFallback || "";
             const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-            if (isMonthOnly) {
-                return `${months[dateObj.getMonth()]} ${dateObj.getFullYear()}`;
-            }
-            const m = dateObj.getMonth() + 1;
-            const d = dateObj.getDate();
-            const y = dateObj.getFullYear() < 1000 ? String(dateObj.getFullYear()).padStart(4, '0') : dateObj.getFullYear();
-            return `${m}/${d}/${y}`;
+            if (isMonthOnly) return `${months[dateObj.getMonth()]} ${dateObj.getFullYear()}`;
+            return `${dateObj.getMonth() + 1}/${dateObj.getDate()}/${dateObj.getFullYear()}`;
         }
         function computeStatus(deathRaw) {
             if (!deathRaw || deathRaw.trim() === "") return "Alive";
@@ -294,18 +285,12 @@
             let days = endDate.getDate() - birthDate.getDate();
             if (days < 0) {
                 months--;
-                const prevMonthDays = new Date(endDate.getFullYear(), endDate.getMonth(), 0).getDate();
-                days += prevMonthDays;
+                days += new Date(endDate.getFullYear(), endDate.getMonth(), 0).getDate();
             }
             if (months < 0) { years--; months += 12; }
-            return {
-                text: `${years} ${years === 1 ? 'year' : 'years'}`,
-                numericYears: years + (months / 12) + (days / 365.25)
-            };
+            return { text: `${years} ${years === 1 ? 'year' : 'years'}`, numericYears: years + (months / 12) + (days / 365.25) };
         }
-        function saveToLocalStorage() {
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(peopleDataMap));
-        }
+        function saveToLocalStorage() { localStorage.setItem(STORAGE_KEY, JSON.stringify(peopleDataMap)); }
         function getFormValidation() {
             const firstName = document.getElementById('form-first-name').value.trim();
             const lastName = document.getElementById('form-last-name').value.trim();
@@ -320,13 +305,7 @@
                 parsedDeath = parseHistoricalDate(deathRaw);
                 if (!parsedDeath || parsedDeath.date < parsedBirth.date || parsedDeath.date > new Date()) return null;
             }
-            return {
-                birthDateObj: parsedBirth.date,
-                birthIsMonthOnly: parsedBirth.isMonthOnly,
-                deathDateObj: parsedDeath ? parsedDeath.date : null,
-                deathIsMonthOnly: parsedDeath ? parsedDeath.isMonthOnly : false,
-                status
-            };
+            return { birthDateObj: parsedBirth.date, birthIsMonthOnly: parsedBirth.isMonthOnly, deathDateObj: parsedDeath ? parsedDeath.date : null, deathIsMonthOnly: parsedDeath ? parsedDeath.isMonthOnly : false, status };
         }
         function updateSubmitButtonState() {
             const btn = document.getElementById('submit-btn');
@@ -339,26 +318,14 @@
             const deathPreview = document.getElementById('death-preview');
             const birthRaw = document.getElementById('form-birth-date').value.trim();
             const deathRaw = document.getElementById('form-death-date').value.trim();
-            // --- BIRTH DATE VALIDATION ---
             if (!birthRaw) {
                 birthPreview.innerText = "";
             } else {
                 const pBirth = parseHistoricalDate(birthRaw);
-                const pDeath = (computeStatus(deathRaw) === "Deceased") ? parseHistoricalDate(deathRaw) : null;
-                if (!pBirth) {
-                    birthPreview.innerText = "Invalid Date Format";
-                    birthPreview.className = "text-[11px] text-red-400 font-mono italic h-4";
-                } else if (pBirth.date > new Date()) {
-                    birthPreview.innerText = "Future Birthdate";
-                    birthPreview.className = "text-[11px] text-red-400 font-mono italic h-4";
-                } else if (pDeath && pBirth.date > pDeath.date) {
-                    birthPreview.innerText = "After Death Date";
-                    birthPreview.className = "text-[11px] text-red-400 font-mono italic h-4";
-                } else {
-                    birthPreview.innerText = "";
-                }
+                if (!pBirth) birthPreview.innerText = "Invalid Date Format";
+                else if (pBirth.date > new Date()) birthPreview.innerText = "Future Birthdate";
+                else birthPreview.innerText = "";
             }
-            // --- DEATH DATE VALIDATION ---
             if (!deathRaw) {
                 deathPreview.innerText = "Alive";
                 deathPreview.className = "text-[11px] text-emerald-400 font-mono italic h-4";
@@ -367,31 +334,13 @@
                 deathPreview.className = "text-[11px] text-amber-400 font-mono italic h-4";
             } else {
                 const pDeath = parseHistoricalDate(deathRaw);
-                const pBirth = parseHistoricalDate(birthRaw);
-                if (!pDeath) {
-                    deathPreview.innerText = "Invalid Date Format";
-                    deathPreview.className = "text-[11px] text-red-400 font-mono italic h-4";
-                } else if (pDeath.date > new Date()) {
-                    deathPreview.innerText = "Future Death Date";
-                    deathPreview.className = "text-[11px] text-red-400 font-mono italic h-4";
-                } else if (pBirth && pDeath.date < pBirth.date) {
-                    deathPreview.innerText = "Before Birth Date";
-                    deathPreview.className = "text-[11px] text-red-400 font-mono italic h-4";
-                } else {
-                    deathPreview.innerText = "Deceased (" + formatSheetDate(pDeath.date, pDeath.isMonthOnly) + ")";
-                    deathPreview.className = "text-[11px] text-slate-400 font-mono italic h-4";
-                }
+                if (!pDeath) deathPreview.innerText = "Invalid Date Format";
+                else deathPreview.innerText = "Deceased (" + formatSheetDate(pDeath.date, pDeath.isMonthOnly) + ")";
             }
         }
-        document.getElementById('form-birth-date').addEventListener('input', function() {
-            updateFormValidations();
-            updateSubmitButtonState();
-        });
-        document.getElementById('form-death-date').addEventListener('input', function() {
-            updateFormValidations();
-            updateSubmitButtonState();
-        });
-        document.getElementById('set-unverified-btn').addEventListener('click', function() {
+        document.getElementById('form-birth-date').addEventListener('input', () => { updateFormValidations(); updateSubmitButtonState(); });
+        document.getElementById('form-death-date').addEventListener('input', () => { updateFormValidations(); updateSubmitButtonState(); });
+        document.getElementById('set-unverified-btn').addEventListener('click', () => {
             const deathInput = document.getElementById('form-death-date');
             deathInput.value = "Unverified";
             deathInput.dispatchEvent(new Event('input'));
@@ -399,17 +348,13 @@
         });
         ['f', 'm'].forEach(code => {
             const val = code.toUpperCase();
-            document.getElementById(`gender-${code}`).addEventListener('click', function() {
+            document.getElementById(`gender-${code}`).addEventListener('click', () => {
                 activeGender = (activeGender === val) ? "" : val;
                 ['f', 'm'].forEach(c => {
-                    const v = c.toUpperCase();
-                    document.getElementById(`gender-${c}`).className = (activeGender === v) ? btnActiveStyle : btnInactiveStyle;
+                    document.getElementById(`gender-${c}`).className = (activeGender === c.toUpperCase()) ? btnActiveStyle : btnInactiveStyle;
                 });
                 updateSubmitButtonState();
             });
-        });
-        ['form-first-name', 'form-middle-name', 'form-last-name', 'form-last-verified'].forEach(id => {
-            document.getElementById(id).addEventListener('input', updateSubmitButtonState);
         });
         function resetFormDefaults() {
             ['form-first-name', 'form-middle-name', 'form-last-name', 'form-birth-date', 'form-death-date', 'form-last-verified'].forEach(id => {
@@ -417,12 +362,11 @@
             });
             document.getElementById('birth-preview').innerText = '';
             document.getElementById('death-preview').innerText = 'Alive';
-            document.getElementById('death-preview').className = 'text-[11px] text-slate-500 font-mono italic h-4';
             activeGender = "";
             ['f', 'm'].forEach(c => document.getElementById(`gender-${c}`).className = btnInactiveStyle);
             updateSubmitButtonState();
         }
-        document.getElementById('submit-btn').addEventListener('click', function() {
+        document.getElementById('submit-btn').addEventListener('click', () => {
             const validData = getFormValidation();
             if (!validData) return;
             const localKey = 'id_' + Date.now() + '_' + Math.random().toString(36).substr(2, 5);
@@ -442,8 +386,8 @@
             renderTable();
             resetFormDefaults();
         });
-        document.getElementById('purge-all-btn').addEventListener('click', function() {
-            if (confirm("Are you sure you want to purge all entries from the database?")) {
+        document.getElementById('purge-all-btn').addEventListener('click', () => {
+            if (confirm("Purge all entries?")) {
                 peopleDataMap = {};
                 saveToLocalStorage();
                 renderTable();
@@ -454,19 +398,17 @@
             document.getElementById('clear-search-btn').classList.toggle('hidden', !searchQuery);
             renderTable();
         });
-        document.getElementById('clear-search-btn').addEventListener('click', function() {
+        document.getElementById('clear-search-btn').addEventListener('click', () => {
             document.getElementById('search-input').value = "";
             searchQuery = "";
-            this.classList.add('hidden');
+            document.getElementById('clear-search-btn').classList.add('hidden');
             renderTable();
         });
         document.querySelectorAll('.filter-btn').forEach(btn => {
             btn.addEventListener('click', function() {
                 currentFilter = this.getAttribute('data-filter');
                 document.querySelectorAll('.filter-btn').forEach(b => {
-                    b.className = (b === this)
-                        ? "filter-btn px-2.5 py-1 rounded bg-cyan-900/60 text-cyan-200 font-bold"
-                        : "filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200";
+                    b.className = (b === this) ? "filter-btn px-2.5 py-1 rounded bg-cyan-900/60 text-cyan-200 font-bold" : "filter-btn px-2.5 py-1 rounded text-slate-400 hover:text-slate-200";
                 });
                 renderTable();
             });
@@ -489,41 +431,33 @@
             renderTable();
         }
         function handleBirthSave(key, el) {
-            const raw = el.innerText.trim();
-            const parsed = parseHistoricalDate(raw);
+            const parsed = parseHistoricalDate(el.innerText.trim());
             if (parsed && peopleDataMap[key]) {
                 peopleDataMap[key].birthIso = parsed.date.toISOString();
                 peopleDataMap[key].birthDisplay = formatSheetDate(parsed.date, parsed.isMonthOnly);
                 saveToLocalStorage();
-            } else if (raw) {
-                alert("Invalid birth date format.");
             }
             activelyEditingKey = null;
             renderTable();
         }
         function handleDeathSave(key, el) {
-            const raw = el.innerText.trim();
             if (peopleDataMap[key]) {
+                const raw = el.innerText.trim();
                 const status = computeStatus(raw);
                 if (status === "Alive") {
                     peopleDataMap[key].deathIso = null;
                     peopleDataMap[key].deathDisplay = "";
                     peopleDataMap[key].status = "Alive";
-                    peopleDataMap[key].lastVerified = "";
                 } else if (status === "Limbo") {
                     peopleDataMap[key].deathIso = null;
                     peopleDataMap[key].deathDisplay = "Unverified";
                     peopleDataMap[key].status = "Limbo";
-                    if (!peopleDataMap[key].lastVerified) peopleDataMap[key].lastVerified = "January 2026";
                 } else {
                     const parsed = parseHistoricalDate(raw);
                     if (parsed) {
                         peopleDataMap[key].deathIso = parsed.date.toISOString();
                         peopleDataMap[key].deathDisplay = formatSheetDate(parsed.date, parsed.isMonthOnly);
                         peopleDataMap[key].status = "Deceased";
-                        peopleDataMap[key].lastVerified = "";
-                    } else {
-                        alert("Invalid death date. Enter a valid date, 'Unverified', or leave blank for Alive.");
                     }
                 }
                 saveToLocalStorage();
@@ -532,9 +466,8 @@
             renderTable();
         }
         function handleVerifiedSave(key, el) {
-            const raw = el.innerText.trim();
             if (peopleDataMap[key]) {
-                peopleDataMap[key].lastVerified = raw;
+                peopleDataMap[key].lastVerified = el.innerText.trim();
                 saveToLocalStorage();
             }
             activelyEditingKey = null;
@@ -548,10 +481,7 @@
                 menu.classList.remove('open');
                 openDropdownKey = null;
             } else {
-                if (openDropdownKey) {
-                    const prev = document.getElementById(`dropdown-${openDropdownKey}`);
-                    if (prev) prev.classList.remove('open');
-                }
+                if (openDropdownKey) document.getElementById(`dropdown-${openDropdownKey}`)?.classList.remove('open');
                 menu.classList.add('open');
                 openDropdownKey = key;
             }
@@ -564,15 +494,14 @@
                 renderTable();
             }
         }
-        document.addEventListener('click', function(e) {
+        document.addEventListener('click', (e) => {
             if (openDropdownKey) {
-                const prev = document.getElementById(`dropdown-${openDropdownKey}`);
-                if (prev) prev.classList.remove('open');
+                document.getElementById(`dropdown-${openDropdownKey}`)?.classList.remove('open');
                 openDropdownKey = null;
             }
-            if (e.target && e.target.classList.contains('delete-btn')) {
+            if (e.target?.classList.contains('delete-btn')) {
                 const key = e.target.getAttribute('data-key');
-                if (confirm("Remove this person from the database?")) {
+                if (confirm("Remove entry?")) {
                     delete peopleDataMap[key];
                     saveToLocalStorage();
                     renderTable();
@@ -586,12 +515,8 @@
             document.getElementById('limbo-count-badge').innerText = entries.filter(e => e.status === "Limbo").length;
         }
         function getStatusBadgeHtml(status) {
-            if (status === "Alive") {
-                return `<span class="inline-block px-2 py-0.5 text-[10px] font-bold rounded bg-emerald-950/80 text-emerald-400 border border-emerald-800/65">Alive</span>`;
-            }
-            if (status === "Limbo") {
-                return `<span class="inline-block px-2 py-0.5 text-[10px] font-bold rounded bg-amber-950/80 text-amber-400 border border-amber-800/65">Limbo</span>`;
-            }
+            if (status === "Alive") return `<span class="inline-block px-2 py-0.5 text-[10px] font-bold rounded bg-emerald-950/80 text-emerald-400 border border-emerald-800/65">Alive</span>`;
+            if (status === "Limbo") return `<span class="inline-block px-2 py-0.5 text-[10px] font-bold rounded bg-amber-950/80 text-amber-400 border border-amber-800/65">Limbo</span>`;
             return `<span class="inline-block px-2 py-0.5 text-[10px] font-bold rounded bg-slate-900 text-slate-400 border border-slate-700">Deceased</span>`;
         }
         function renderTable() {
@@ -600,14 +525,11 @@
             const tableWrapper = document.getElementById('table-wrapper');
             const controlsWrapper = document.getElementById('controls-wrapper');
             const allKeys = Object.keys(peopleDataMap);
-            
             if (allKeys.length === 0) {
                 tableWrapper.classList.add('hidden');
                 controlsWrapper.classList.add('hidden');
-                controlsWrapper.classList.remove('flex');
                 return;
             }
-            
             tableWrapper.classList.remove('hidden');
             controlsWrapper.classList.remove('hidden');
             controlsWrapper.classList.add('flex');
@@ -617,15 +539,9 @@
                 const ageInfo = calculateSheetAge(item.birthIso, item.deathIso, item.status);
                 return { localKey: k, ...item, fullName, ageInfo };
             });
-            if (currentFilter !== "ALL") {
-                items = items.filter(i => i.status === currentFilter);
-            }
+            if (currentFilter !== "ALL") items = items.filter(i => i.status === currentFilter);
             if (searchQuery) {
-                const queryTerms = searchQuery.split(/\s+/).filter(Boolean);
-                items = items.filter(i => {
-                    const searchableText = `${i.fullName} ${i.birthDisplay} ${i.deathDisplay} ${i.status}`.toLowerCase();
-                    return queryTerms.every(term => searchableText.includes(term));
-                });
+                items = items.filter(i => `${i.fullName} ${i.birthDisplay} ${i.deathDisplay} ${i.status}`.toLowerCase().includes(searchQuery));
             }
             items.sort((a, b) => {
                 if (currentSort === "birth-asc") return new Date(a.birthIso) - new Date(b.birthIso);
@@ -633,19 +549,13 @@
                 if (currentSort === "name-asc") return a.fullName.localeCompare(b.fullName);
                 return 0;
             });
-            const tableBody = document.getElementById('table-body');
-            tableBody.innerHTML = items.map(item => `
+            document.getElementById('table-body').innerHTML = items.map(item => `
                 <tr id="row-${item.localKey}" class="hover:bg-slate-900/60 transition-colors text-xs border-b border-slate-800/80">
-                    <td contenteditable="true"
-                        onfocus="handleCellFocus('${item.localKey}')"
-                        onblur="handleNameSave('${item.localKey}', this)"
-                        onkeydown="if(event.key === 'Enter'){event.preventDefault(); this.blur();}"
-                        class="editable-cell px-4 py-3 font-medium text-slate-200 text-center border-r border-slate-800/80 cursor-edit">${item.fullName}</td>
+                    <td contenteditable="true" onfocus="handleCellFocus('${item.localKey}')" onblur="handleNameSave('${item.localKey}', this)" class="editable-cell px-4 py-3 font-medium text-slate-200 text-center border-r border-slate-800/80">${item.fullName}</td>
                     <td class="px-2 py-3 text-center border-r border-slate-800/80 relative">
                         <div class="relative inline-block text-left w-12 mx-auto">
-                            <button onclick="toggleDropdownMenu('${item.localKey}', event)" class="flex items-center justify-between w-full px-1.5 py-0.5 text-[10px] font-bold border border-slate-800 rounded bg-slate-950/60 text-slate-300 hover:bg-slate-800">
+                            <button onclick="toggleDropdownMenu('${item.localKey}', event)" class="flex items-center justify-between w-full px-1.5 py-0.5 text-[10px] font-bold border border-slate-800 rounded bg-slate-950/60 text-slate-300">
                                 <span class="mx-auto">${item.gender}</span>
-                                <svg class="w-2 h-2 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div id="dropdown-${item.localKey}" class="dropdown-menu absolute left-0 top-full w-full bg-slate-950 border border-slate-800 rounded-b shadow-xl z-50 py-0.5">
                                 <button onclick="selectGenderOption('${item.localKey}', 'F')" class="block w-full text-center py-0.5 text-[10px] font-bold text-slate-400 hover:bg-slate-800">F</button>
@@ -653,30 +563,15 @@
                             </div>
                         </div>
                     </td>
-                    <td contenteditable="true"
-                        onfocus="handleCellFocus('${item.localKey}')"
-                        onblur="handleBirthSave('${item.localKey}', this)"
-                        onkeydown="if(event.key === 'Enter'){event.preventDefault(); this.blur();}"
-                        class="editable-cell px-4 py-3 text-slate-400 text-center border-r border-slate-800/80 cursor-edit">${item.birthDisplay}</td>
-                    <td contenteditable="true"
-                        onfocus="handleCellFocus('${item.localKey}')"
-                        onblur="handleDeathSave('${item.localKey}', this)"
-                        onkeydown="if(event.key === 'Enter'){event.preventDefault(); this.blur();}"
-                        class="editable-cell px-4 py-3 ${item.status === 'Limbo' ? 'text-amber-400/90 italic' : 'text-slate-400'} text-center border-r border-slate-800/80 cursor-edit">${item.deathDisplay || '<span class="text-slate-600">—</span>'}</td>
-                    <td class="px-4 py-3 text-cyan-400/90 font-semibold text-center border-r border-slate-800/80 select-none">${item.ageInfo.text}</td>
-                    <td class="px-3 py-3 text-center border-r border-slate-800/80 select-none">${getStatusBadgeHtml(item.status)}</td>
-                    <td contenteditable="true"
-                        onfocus="handleCellFocus('${item.localKey}')"
-                        onblur="handleVerifiedSave('${item.localKey}', this)"
-                        onkeydown="if(event.key === 'Enter'){event.preventDefault(); this.blur();}"
-                        class="editable-cell px-4 py-3 text-amber-300/80 text-center border-r border-slate-800/80 cursor-edit">${item.lastVerified || '<span class="text-slate-700">—</span>'}</td>
-                    <td class="px-3 py-3 text-center select-none">
-                        <button type="button" data-key="${item.localKey}" class="delete-btn text-red-400 hover:text-red-300 font-bold bg-red-950/40 hover:bg-red-900/40 border border-red-900/30 px-2 py-0.5 rounded text-[11px]">Purge</button>
-                    </td>
+                    <td contenteditable="true" onfocus="handleCellFocus('${item.localKey}')" onblur="handleBirthSave('${item.localKey}', this)" class="editable-cell px-4 py-3 text-slate-400 text-center border-r border-slate-800/80">${item.birthDisplay}</td>
+                    <td contenteditable="true" onfocus="handleCellFocus('${item.localKey}')" onblur="handleDeathSave('${item.localKey}', this)" class="editable-cell px-4 py-3 text-center border-r border-slate-800/80">${item.deathDisplay || '—'}</td>
+                    <td class="px-4 py-3 text-cyan-400/90 font-semibold text-center border-r border-slate-800/80">${item.ageInfo.text}</td>
+                    <td class="px-3 py-3 text-center border-r border-slate-800/80">${getStatusBadgeHtml(item.status)}</td>
+                    <td contenteditable="true" onfocus="handleCellFocus('${item.localKey}')" onblur="handleVerifiedSave('${item.localKey}', this)" class="editable-cell px-4 py-3 text-amber-300/80 text-center border-r border-slate-800/80">${item.lastVerified || '—'}</td>
+                    <td class="px-3 py-3 text-center"><button type="button" data-key="${item.localKey}" class="delete-btn text-red-400 font-bold bg-red-950/40 px-2 py-0.5 rounded text-[11px]">Purge</button></td>
                 </tr>
             `).join('');
         }
-        // Standard RFC-compliant CSV parser for Google Sheets export
         function parseCSV(csvText) {
             const rows = [];
             let currentRow = [];
@@ -698,9 +593,7 @@
                 } else if ((char === '\r' || char === '\n') && !inQuotes) {
                     if (char === '\r' && nextChar === '\n') i++;
                     currentRow.push(currentField.trim());
-                    if (currentRow.some(cell => cell !== '')) {
-                        rows.push(currentRow);
-                    }
+                    if (currentRow.some(cell => cell !== '')) rows.push(currentRow);
                     currentRow = [];
                     currentField = '';
                 } else {
@@ -709,13 +602,10 @@
             }
             if (currentField !== '' || currentRow.length > 0) {
                 currentRow.push(currentField.trim());
-                if (currentRow.some(cell => cell !== '')) {
-                    rows.push(currentRow);
-                }
+                if (currentRow.some(cell => cell !== '')) rows.push(currentRow);
             }
             return rows;
         }
-        // Fetch live data from the "People's Ages" tab in Google Sheets
         document.getElementById('load-sheet-btn').addEventListener('click', async function() {
             const btn = this;
             const originalText = btn.innerText;
@@ -723,11 +613,8 @@
             btn.innerText = "Syncing Sheet...";
             try {
                 const response = await fetch(GOOGLE_SHEET_CSV_URL, { cache: 'no-store' });
-                if (!response.ok) {
-                    throw new Error(`HTTP ${response.status}`);
-                }
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const csvText = await response.text();
-                // Detect if Google redirected to a login HTML page (sheet isn't shared publicly)
                 if (csvText.trim().startsWith('<!DOCTYPE html>') || csvText.includes('accounts.google.com')) {
                     throw new Error("AUTH_REQUIRED");
                 }
@@ -742,11 +629,9 @@
                     const birthRaw = (row[2] || "").trim();
                     const deathRaw = (row[3] || "").trim();
                     const sheetStatus = (row[5] || "").trim();
-                    // Skip blank rows or the bottom helper "SEARCH / FIRST NAME / LAST NAME" block
                     if (!fullName || !birthRaw || fullName.toUpperCase() === 'SEARCH') return;
                     const pBirth = parseHistoricalDate(birthRaw);
                     if (!pBirth) return;
-                    // Split full name into first, middle, last
                     const nameParts = fullName.split(/\s+/);
                     const firstName = nameParts[0];
                     const middleName = nameParts.length > 2 ? nameParts.slice(1, -1).join(" ") : "";
@@ -754,10 +639,8 @@
                     let status = computeStatus(deathRaw);
                     if (sheetStatus === "Limbo") status = "Limbo";
                     const pDeath = status === "Deceased" ? parseHistoricalDate(deathRaw) : null;
-                    // Deterministic key prevents duplicates when re-syncing the sheet
                     const slug = `${fullName}_${birthRaw}`.toLowerCase().replace(/[^a-z0-9]+/g, '_');
                     const key = `gsheet_${slug}`;
-                    // Preserve any manually entered "lastVerified" note if this Limbo entry already existed
                     const existingVerified = peopleDataMap[key] ? peopleDataMap[key].lastVerified : "";
                     peopleDataMap[key] = {
                         firstName,
@@ -791,17 +674,7 @@
                 btn.disabled = false;
             }
         });
-        // Dynamically sync sticky table header offset with the search/controls bar height
-        const controlsEl = document.getElementById('controls-wrapper');
-        const syncStickyOffset = () => {
-            if (controlsEl && !controlsEl.classList.contains('hidden')) {
-                document.documentElement.style.setProperty('--controls-height', `${controlsEl.offsetHeight}px`);
-            }
-        };
-        new ResizeObserver(syncStickyOffset).observe(controlsEl);
-        updateSubmitButtonState();
-        renderTable();
-        setInterval(renderTable, 1000);
+
         // --- Standalone App (PWA) Setup ---
         (function setupStandaloneApp() {
             const iconHref = document.getElementById('app-icon').href;
@@ -837,6 +710,8 @@
                 installBtn.classList.add('hidden');
             });
         })();
+
+        renderTable();
     </script>
 </body>
 </html>
